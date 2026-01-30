@@ -13,7 +13,7 @@ Here is an overview of the topics covered in this documentation:
 1. **[Design Decisions & Color Palette](https://github.com/gongabriela/personal_portfolio/wiki/Design-decisions-&-color-palette)**
    * Why I chose the "Neon/Dark Glass" aesthetic and how CSS Variables manage the theme.
 
-2. **[HTML & CSS Fundamentals]()** (IN PROGRESS...)
+2. **[HTML & CSS Fundamentals](https://github.com/gongabriela/personal_portfolio/wiki/About-HTML-and-CSS#html--css-fundamentals)** 
    * The boilerplate structure and the Box Model theory.
 
 3. **[HTML Semantics]()** (IN PROGRESS...)
