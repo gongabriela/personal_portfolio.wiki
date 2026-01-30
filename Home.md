@@ -14,7 +14,7 @@ Here is an overview of the topics covered in this documentation:
    * Why I chose the "Neon/Dark Glass" aesthetic and how CSS Variables manage the theme.
 
 2. **[HTML & CSS Fundamentals](https://github.com/gongabriela/personal_portfolio/wiki/About-HTML-and-CSS#html--css-fundamentals)** 
-   * The boilerplate structure and the Box Model theory.
+   * Semantic HTML, the DOM Tree architecture, and CSS core logic (Rules, Specificity & Inheritance).
 
 3. **[HTML Semantics]()** (IN PROGRESS...)
    * Why I used tags like `<nav>`, `<aside>`, and `<article>` instead of just `<div>`.
