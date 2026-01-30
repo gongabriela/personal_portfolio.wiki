@@ -22,7 +22,7 @@ Here is an overview of the topics covered in this documentation:
 4. **[CSS Layout: Grid vs. Flexbox](https://github.com/gongabriela/personal_portfolio/wiki/4.-CSS:-Box-Model,-Grid,-Flexbox)**
    * A deep dive into how I structured the Dashboard (Grid) and the components (Flexbox).
 
-5. **[Interactivity & Animations]()** (IN PROGRESS...)
+5. **[Interactivity & Animations](https://github.com/gongabriela/personal_portfolio/wiki/5.-CSS:-Interactivity-&-Animations)**
    * Explaining the hover effects, transitions, and the "jump" animations on cards.
 6. **[Responsiveness & Media Queries]()** (IN PROGRESS...)
    * How the site adapts to Tablets and Mobile devices using the "Desktop-First" strategy and Breakpoints.
