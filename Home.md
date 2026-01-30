@@ -19,7 +19,7 @@ Here is an overview of the topics covered in this documentation:
 3. **[HTML Semantics](https://github.com/gongabriela/personal_portfolio/wiki/3.-HTML-Semantics)** 
    * Why I used tags like `<nav>`, `<aside>`, and `<article>` instead of just `<div>`.
 
-4. **[CSS Layout: Grid vs. Flexbox]()** (IN PROGRESS...)
+4. **[CSS Layout: Grid vs. Flexbox](https://github.com/gongabriela/personal_portfolio/wiki/4.-CSS:-Box-Model,-Grid,-Flexbox)**
    * A deep dive into how I structured the Dashboard (Grid) and the components (Flexbox).
 
 5. **[Interactivity & Animations]()** (IN PROGRESS...)
