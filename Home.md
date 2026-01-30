@@ -10,7 +10,7 @@ In this Wiki, I document the theoretical concepts of HTML and CSS learned during
 
 Here is an overview of the topics covered in this documentation:
 
-1. **[Design Decisions & Color Palette](https://github.com/gongabriela/personal_portfolio/wiki/Design-decisions-&-color-palette)** (IN PROGRESS...)
+1. **[Design Decisions & Color Palette](https://github.com/gongabriela/personal_portfolio/wiki/Design-decisions-&-color-palette)**
    * Why I chose the "Neon/Dark Glass" aesthetic and how CSS Variables manage the theme.
 
 2. **[HTML & CSS Fundamentals]()** (IN PROGRESS...)
