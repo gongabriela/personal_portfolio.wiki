@@ -1,0 +1,30 @@
+# Welcome to the Personal Portfolio Wiki!
+
+Welcome to the official documentation of my first web development project. 
+This project was developed as part of the **Web Fundamentals** module of the **UPskill ServiceNow 25/26** program.
+
+## Goal
+In this Wiki, I document the theoretical concepts of HTML and CSS learned during the course and explain how I implemented them to build this responsive portfolio. It serves as both a study guide and a technical breakdown of the project.
+
+## Table of Contents
+
+Here is an overview of the topics covered in this documentation:
+
+1. **[Design Decisions & Color Palette]()** (IN PROGRESS...)
+   * Why I chose the "Neon/Dark Glass" aesthetic and how CSS Variables manage the theme.
+
+2. **[HTML & CSS Fundamentals]()** (IN PROGRESS...)
+   * The boilerplate structure and the Box Model theory.
+
+3. **[HTML Semantics]()** (IN PROGRESS...)
+   * Why I used tags like `<nav>`, `<aside>`, and `<article>` instead of just `<div>`.
+
+4. **[CSS Layout: Grid vs. Flexbox]()** (IN PROGRESS...)
+   * A deep dive into how I structured the Dashboard (Grid) and the components (Flexbox).
+
+5. **[Interactivity & Animations]()** (IN PROGRESS...)
+   * Explaining the hover effects, transitions, and the "jump" animations on cards.
+6. **[Responsiveness & Media Queries]()** (IN PROGRESS...)
+   * How the site adapts to Tablets and Mobile devices using the "Desktop-First" strategy and Breakpoints.
+---
+*Created by [Gabriela Oliveira](https://github.com/gongabriela)*
